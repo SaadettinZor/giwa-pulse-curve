@@ -1,0 +1,4 @@
+{"name":"giwa-pulse-curve","private":true,"type":"module",
+"scripts":{"dev":"vite","build":"tsc --noEmit && vite build"},
+"dependencies":{"@ammora-protocol/sdk":"0.4.4","viem":"2.58.15"},
+"devDependencies":{"typescript":"5.9.3","vite":"7.1.12"}}

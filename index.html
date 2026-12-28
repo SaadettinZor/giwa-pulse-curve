@@ -1,0 +1,15 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GIWA Pulse Curve</title>
+<style>:root{color-scheme:light dark;--a:light-dark(#3b2fd0,#a9a2ff);--l:light-dark(#d5d3ea,#34324d)}
+body{font:16px/1.5 system-ui,sans-serif;max-width:44rem;margin:auto;padding:1rem}h1,h2{color:var(--a)}section{border-top:2px solid var(--l);padding:.5rem 0 1rem}
+input,button,select{font:inherit;padding:.45rem;margin:.2rem 0;max-width:100%}input,select{width:100%;box-sizing:border-box}
+pre{white-space:pre-wrap;word-break:break-all;border:1px solid var(--l);padding:.6rem}progress{width:100%}
+#preview{position:sticky;bottom:0;background:Canvas;border:2px solid var(--a);padding:.6rem;max-height:60vh;overflow:auto}</style></head><body>
+<h1>GIWA Pulse Curve</h1><p>Yalnızca GIWA Sepolia test ağı. Onaylamadan hiçbir işlem imzaya gitmez.</p>
+<button id="connect">Cüzdanı bağla</button> <span id="who"></span>
+<section><h2>1. Ücret ayarını seç</h2><button id="load">Config listesini getir</button><select id="configs"></select><pre id="configInfo"></pre></section>
+<section><h2>2. Token oluştur</h2><input id="name" placeholder="Token adı"><input id="symbol" placeholder="Sembol"><input id="uri" placeholder="Metadata URI (https:// veya ipfs://)"><button id="create">Önizle</button></section>
+<section><h2>3. Al / sat</h2><input id="curve" placeholder="Curve adresi (0x…)"><input id="amount" placeholder="Miktar (alışta WETH, satışta token)">
+<button id="wrap">ETH’yi WETH’e çevir</button> <button id="buy">Alışı önizle</button> <button id="sell">Satışı önizle</button></section>
+<section><h2>4. Mezuniyet</h2><button id="status">Durumu göster</button> <button id="migrate">Havuza taşımayı önizle</button><progress id="bar" max="100" value="0"></progress><pre id="grad"></pre></section>
+<pre id="log" aria-live="polite"></pre><div id="preview" hidden><pre id="plan"></pre><button id="confirm">Onayla ve cüzdanda imzala</button> <button id="cancel">Vazgeç</button></div>
+<script type="module" src="/src/main.ts"></script></body></html>
